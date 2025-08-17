@@ -1,0 +1,174 @@
+/**
+* Implements highlight color through css variable
+*/
+.el-button {
+  &:hover,
+  &:focus {
+    color: #666;
+  }
+
+  &.el-button--primary {
+    background-color: var(--ph-accent-color, #4353ff);
+    border-color: var(--ph-accent-color, #4353ff);
+    color: #fff;
+
+    &:hover,
+    &:focus {
+      background-color: var(--ph-accent-color, #4353ff);
+      border-color: var(--ph-accent-color, #4353ff);
+      color: #fff;
+    }
+  }
+
+  &.el-button--text,
+  &.el-button--text:hover {
+    color: #999;
+  }
+}
+
+.el-button--danger.is-plain:hover,
+.el-button--danger.is-plain:focus {
+  color: #fff;
+}
+
+.el-progress-bar__inner {
+  background-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-pagination {
+  .el-pager li {
+    &.active,
+    &:hover {
+      color: var(--ph-accent-color, #4353ff);
+    }
+  }
+  button:hover {
+    color: var(--ph-accent-color, #4353ff);
+
+    &:disabled {
+      color: #c0c4cc;
+    }
+  }
+}
+
+// progress
+path.el-progress-circle__track {
+  stroke: #d8d8d8;
+}
+.el-progress:not(.is-success) {
+  path.el-progress-circle__path {
+    stroke: var(--ph-accent-color, #4353ff);
+  }
+}
+
+// menu
+.el-menu--horizontal > .el-menu-item.is-active {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+
+// tabs
+.el-tabs__active-bar {
+  background-color: var(--ph-accent-color, #4353ff);
+}
+
+// badge
+.el-badge__content--primary {
+  background-color: var(--ph-accent-color, #4353ff);
+}
+.el-badge__content {
+  font-size: 10px;
+  line-height: 16px;
+}
+
+.el-switch.is-checked .el-switch__core {
+  background-color: var(--ph-accent-color, #4353ff);
+  border-color: var(--ph-accent-color, #4353ff);
+}
+.el-switch__label.is-active {
+  color: var(--ph-accent-color, #4353ff);
+}
+
+// cal
+.el-date-table td.start-date span,
+.el-date-table td.end-date span {
+  background-color: var(--ph-accent-color, #4353ff);
+}
+
+// path
+.el-loading-spinner .path {
+  stroke: var(--ph-accent-color, #4353ff) !important;
+}
+
+.el-select .el-input.is-focus input.el-input__inner,
+.el-select input.el-input__inner:focus {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-select-dropdown__item.selected {
+  color: var(--ph-accent-color, #4353ff);
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-checkbox__input.is-indeterminate .el-checkbox__inner {
+  background-color: var(--ph-accent-color, #4353ff);
+  border-color: var(--ph-accent-color, #4353ff);
+}
+.el-checkbox__inner:hover,
+.el-checkbox__input.is-focus .el-checkbox__inner {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-table .ascending .sort-caret.ascending {
+  border-bottom-color: var(--ph-accent-color, #4353ff);
+}
+.el-table .descending .sort-caret.descending {
+  border-top-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-radio-button__orig-radio:checked + .el-radio-button__inner {
+  color: #ffffff;
+  background-color: var(--ph-accent-color, #4353ff);
+  border-color: var(--ph-accent-color, #4353ff);
+  box-shadow: -1px 0 0 0 var(--ph-accent-color, #4353ff);
+}
+
+.el-radio.is-bordered {
+  background: #fff;
+}
+.el-radio.is-bordered.is-checked {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+.el-radio__input.is-checked .el-radio__inner {
+  border-color: var(--ph-accent-color, #4353ff);
+  background: var(--ph-accent-color, #4353ff);
+}
+
+.el-slider__button {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+.el-slider__bar {
+  background-color: var(--ph-accent-color, #4353ff);
+}
+.el-input-number__increase:hover:not(.is-disabled)
+  ~ .el-input
+  .el-input__inner:not(.is-disabled),
+.el-input-number__decrease:hover:not(.is-disabled)
+  ~ .el-input
+  .el-input__inner:not(.is-disabled) {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-tag {
+  &.el-tag--primary {
+    color: var(--ph-accent-color, #4353ff);
+    background-color: var(--ph-accent-color-10, #4353ff1a);
+  }
+}
+
+.el-range-editor.is-active {
+  border-color: var(--ph-accent-color, #4353ff);
+}
+
+.el-pagination.is-background .el-pager li:not(.disabled).active {
+  background-color: var(--ph-accent-color, #4353ff);
+}

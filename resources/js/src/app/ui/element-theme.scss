@@ -1,0 +1,82 @@
+$--color-success: #5cb85c;
+$--color-primary: #222; // some generic default
+$--color-warning: #e6a23c;
+$--color-danger: #f56c6c;
+$--color-info: #909399;
+$--font-path: "/wp-content/plugins/project-huddle/assets/fonts";
+
+$--tag-border: transparent;
+$--tag-info-border: transparent;
+$--tag-primary-border: transparent;
+$--tag-success-border: transparent;
+$--tag-warning-border: transparent;
+$--tag-danger-border: transparent;
+
+$--pagination-fill: transparent !default;
+$--pagination-button-disabled-fill: transparent !default;
+
+$--timeline-node-color: #e8e8e8;
+
+// tooltip
+$--tooltip-padding: 4px 6px;
+$--tooltip-arrow-size: 3px;
+$--tooltip-font-size: 11px;
+$--tooltip-fill: #51595f;
+.el-tooltip__popper {
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.28);
+}
+
+// spinner
+$--loading-spinner-size: 32px;
+
+$--card-border-color: transparent;
+$--box-shadow--light: 0 0 0 1px rgba(35, 40, 45, 0.05),
+  0 0 30px rgba(0, 0, 0, 0.05);
+
+.el-popover {
+  text-align: left !important;
+  word-break: normal !important;
+}
+
+table.el-date-table {
+  border: none !important;
+  td,
+  th {
+    border: none !important;
+  }
+}
+
+.el-date-editor .el-range-separator {
+  width: 25px;
+}
+
+.el-picker-panel__icon-btn {
+  width: 25px !important;
+  padding: 0 !important;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="checkbox"],
+input[type="color"],
+input[type="date"],
+input[type="datetime"],
+input[type="datetime-local"],
+input[type="email"],
+input[type="month"],
+input[type="number"],
+input[type="search"],
+input[type="radio"],
+input[type="tel"],
+input[type="text"],
+input[type="time"],
+input[type="url"],
+input[type="week"],
+select,
+textarea {
+  box-shadow: none;
+}
+
+input.el-input__inner::placeholder {
+  color: #909399;
+}

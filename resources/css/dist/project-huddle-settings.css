@@ -1,0 +1,39 @@
+/*!*********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??clonedRuleSet-2.use[1]!./node_modules/postcss-loader/dist/cjs.js??clonedRuleSet-2.use[2]!./node_modules/sass-loader/dist/cjs.js??clonedRuleSet-2.use[3]!./assets/css/sass/project-huddle-settings.scss ***!
+  \*********************************************************************************************************************************************************************************************************************************************************/
+/* Settings Page */
+
+.ph-project_page_project_huddle_settings .wp-picker-container,
+.toplevel_page_project_huddle_settings .wp-picker-container {
+  display: block;
+}
+
+.ph-project_page_project_huddle_settings span.description,
+.toplevel_page_project_huddle_settings span.description {
+  color: #999;
+}
+
+.ph-project_page_project_huddle_settings .form-table tr > th > strong,
+.toplevel_page_project_huddle_settings .form-table tr > th > strong {
+  font-size: 18px;
+  color: #a3a3a3;
+}
+
+.ph-project_page_project_huddle_settings label.radio,
+.toplevel_page_project_huddle_settings label.radio {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.ph-project_page_project_huddle_settings input[type=text],
+.toplevel_page_project_huddle_settings input[type=text] {
+  width: 100%;
+  max-width: 380px;
+  display: block;
+}
+
+.ph-project_page_project_huddle_settings strong.divider,
+.toplevel_page_project_huddle_settings strong.divider {
+  font-weight: 300;
+  font-size: 20px;
+}

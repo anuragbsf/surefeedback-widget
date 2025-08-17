@@ -1,0 +1,116 @@
+@mixin editor-styles {
+  font-size: 13px;
+  line-height: 1.4em;
+  color: #51595f;
+  text-align: left;
+
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  img.emoji {
+    display: inline !important;
+    border: none !important;
+    height: 1em !important;
+    width: 1em !important;
+    margin: 0 0.07em !important;
+    vertical-align: -0.1em !important;
+    background: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+  }
+
+  p,
+  ol,
+  ul,
+  pre,
+  blockquote {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.4em;
+    padding: 0;
+    word-break: break-word;
+  }
+
+  strong,
+  b {
+    font-weight: bold;
+    color: #000;
+  }
+  em,
+  i {
+    font-style: italic;
+  }
+
+  p {
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1.4em;
+    font-size: 13px;
+  }
+
+  a {
+    text-decoration: none;
+    color: var(--ph-accent-color, #4353ff);
+    word-break: break-word;
+  }
+  ol,
+  ul {
+    padding: 0;
+    margin-left: 25px;
+    margin-bottom: 10px;
+    li {
+      margin: 0 0 3px 0;
+      padding: 0;
+    }
+  }
+  ul {
+    list-style: disc;
+  }
+  ol {
+    list-style: decimal;
+  }
+
+  code,
+  pre {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 3px;
+  }
+  pre {
+    white-space: pre-wrap;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    padding: 5px 10px;
+  }
+  code {
+    font-size: 85%;
+    padding-bottom: 2px;
+    padding-top: 2px;
+  }
+  code:before,
+  code:after {
+    content: "\A0";
+    letter-spacing: -2px;
+  }
+
+  pre code {
+    background: transparent;
+    padding: 0;
+    &:before,
+    &:after {
+      content: none;
+    }
+  }
+
+  blockquote {
+    border-left: 4px solid #ccc;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    padding-left: 16px;
+  }
+
+  p:empty::after {
+    content: "\00A0";
+  }
+}

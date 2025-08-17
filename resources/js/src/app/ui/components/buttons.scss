@@ -1,0 +1,13 @@
+.el-button {
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  font-weight: bold !important;
+  text-decoration: none;
+}
+
+$--button-small-font-size: 10px;
+$--button-mini-font-size: 10px;
+$--button-font-size: 10px;
+$--button-padding-vertical: 16px;
+$--button-padding-horizontal: 20px;

@@ -1,0 +1,23 @@
+{
+    "/assets/js/dist/project-huddle.js": "/assets/js/dist/project-huddle.js",
+    "/assets/js/dist/project-huddle.admin.js": "/assets/js/dist/project-huddle.admin.js",
+    "/assets/js/dist/project-huddle-shortcodes.js": "/assets/js/dist/project-huddle-shortcodes.js",
+    "/assets/js/dist/project-huddle-dashboard.js": "/assets/js/dist/project-huddle-dashboard.js",
+    "/assets/js/dist/project-huddle-setup.js": "/assets/js/dist/project-huddle-setup.js",
+    "/assets/js/dist/ph-components.js": "/assets/js/dist/ph-components.js",
+    "/assets/js/dist/ph-website-comments.js": "/assets/js/dist/ph-website-comments.js",
+    "/assets/js/dist/ph-website-comments-admin.js": "/assets/js/dist/ph-website-comments-admin.js",
+    "/assets/css/dist/ph-user-settings.css": "/assets/css/dist/ph-user-settings.css",
+    "/assets/css/dist/ph-extensions-admin.css": "/assets/css/dist/ph-extensions-admin.css",
+    "/assets/css/dist/project-huddle-admin.css": "/assets/css/dist/project-huddle-admin.css",
+    "/assets/css/dist/project-huddle.css": "/assets/css/dist/project-huddle.css",
+    "/assets/css/dist/project-huddle-shortcodes.css": "/assets/css/dist/project-huddle-shortcodes.css",
+    "/assets/css/dist/ph-key-pair.css": "/assets/css/dist/ph-key-pair.css",
+    "/assets/css/dist/ph-website-comments-parent.css": "/assets/css/dist/ph-website-comments-parent.css",
+    "/assets/css/dist/ph-website-comments-admin.css": "/assets/css/dist/ph-website-comments-admin.css",
+    "/assets/css/dist/ph-dashboard.css": "/assets/css/dist/ph-dashboard.css",
+    "/assets/css/dist/ph-website-comments.css": "/assets/css/dist/ph-website-comments.css",
+    "/assets/css/dist/project-huddle-setup.css": "/assets/css/dist/project-huddle-setup.css",
+    "/assets/js/dist/ph-upgrade-handler.js": "/assets/js/dist/ph-upgrade-handler.js",
+    "/assets/js/dist/ph-key-pair.js": "/assets/js/dist/ph-key-pair.js"
+}
