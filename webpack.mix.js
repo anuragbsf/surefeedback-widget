@@ -131,18 +131,6 @@ if (!argv || !argv.env || !argv.env.exclude_css) {
 | Javascript Assets
 |--------------------------------------------------------------------------
 */
-mix
-  .js(jsSrc + "/mockup/front-end/main.js", jsDist + "/project-huddle.js")
-  .vue();
-mix
-  .js(jsSrc + "/mockup/admin/main.js", jsDist + "/project-huddle.admin.js")
-  .vue();
-mix
-  .js(jsSrc + "/shortcodes/main.js", jsDist + "/project-huddle-shortcodes.js")
-  .vue();
-mix
-  .js(jsSrc + "/dashboard/main.js", jsDist + "/project-huddle-dashboard.js")
-  .vue();
 mix.js(jsSrc + "/wizard/main.js", jsDist + "/project-huddle-setup.js").vue();
 mix.js(jsSrc + "/components/main.js", jsDist + "/ph-components.js").vue();
 mix.babel(jsSrc + "/upgrades/main.js", jsDist + "/ph-upgrade-handler.js").vue();

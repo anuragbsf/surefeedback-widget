@@ -1,0 +1,20 @@
+{
+    "/resources/js/dist/project-huddle.js": "/resources/js/dist/project-huddle.js",
+    "/resources/js/dist/project-huddle-setup.js": "/resources/js/dist/project-huddle-setup.js",
+    "/resources/js/dist/ph-components.js": "/resources/js/dist/ph-components.js",
+    "/resources/js/dist/ph-website-comments.js": "/resources/js/dist/ph-website-comments.js",
+    "/resources/js/dist/ph-website-comments-admin.js": "/resources/js/dist/ph-website-comments-admin.js",
+    "/resources/css/dist/ph-user-settings.css": "/resources/css/dist/ph-user-settings.css",
+    "/resources/css/dist/ph-extensions-admin.css": "/resources/css/dist/ph-extensions-admin.css",
+    "/resources/css/dist/project-huddle-admin.css": "/resources/css/dist/project-huddle-admin.css",
+    "/resources/css/dist/project-huddle.css": "/resources/css/dist/project-huddle.css",
+    "/resources/css/dist/project-huddle-shortcodes.css": "/resources/css/dist/project-huddle-shortcodes.css",
+    "/resources/css/dist/ph-key-pair.css": "/resources/css/dist/ph-key-pair.css",
+    "/resources/css/dist/ph-website-comments-parent.css": "/resources/css/dist/ph-website-comments-parent.css",
+    "/resources/css/dist/ph-website-comments-admin.css": "/resources/css/dist/ph-website-comments-admin.css",
+    "/resources/css/dist/ph-dashboard.css": "/resources/css/dist/ph-dashboard.css",
+    "/resources/css/dist/ph-website-comments.css": "/resources/css/dist/ph-website-comments.css",
+    "/resources/css/dist/project-huddle-setup.css": "/resources/css/dist/project-huddle-setup.css",
+    "/resources/js/dist/ph-upgrade-handler.js": "/resources/js/dist/ph-upgrade-handler.js",
+    "/resources/js/dist/ph-key-pair.js": "/resources/js/dist/ph-key-pair.js"
+}

@@ -163,13 +163,6 @@
             </div>
             
             <div class="features">
-                <div class="feature">
-                    <div class="feature-icon">📍</div>
-                    <div class="feature-text">
-                        <div class="feature-title">Spatial Comments</div>
-                        <div class="feature-description">Pin feedback directly to UI elements with precision positioning</div>
-                    </div>
-                </div>
                 
                 <div class="feature">
                     <div class="feature-icon">⚡</div>
